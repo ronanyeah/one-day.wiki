@@ -1,3 +1,3 @@
 # one-day
 
-- [Setup]("Setup")
+- [Setup](Setup)
