@@ -1,5 +1,3 @@
-# Setup
-
 1. Install [Node.js](https://nodejs.org/en/download/).
 1. Open terminal.
 1. `npm --version`.
