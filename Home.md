@@ -1,3 +1,3 @@
 # one-day
 
-- [Setup]("./notes/setup.md")
+- [Setup]("Setup")
